@@ -2,7 +2,7 @@
 
 Een rustig, leerlinggericht prototype voor het atelier **Muziek & Media** van OV+ Egmont & Hoorn.
 
-## v0.1
+## v0.2
 - zes routes: Explorer, Musician, Producer, Designer, Media Maker en Coder
 - drie soorten uitdaging: Explore, Create en Deep Dive
 - vijf zelfstandige startmissies
