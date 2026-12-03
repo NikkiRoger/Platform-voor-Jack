@@ -209,3 +209,43 @@ body:not(.locked) .adventure-section .wrap{width:min(1350px,calc(100% - 36px))}
 .grid .card .bottom{margin-top:auto}
 .grid .card .mission-open,.grid .card .bottom a{font-size:.91rem!important;padding:11px 14px!important}
 @media(max-width:650px){.pixel-map{height:570px!important;border-width:6px!important}.pixel-world{min-width:77px!important;max-width:88px!important;padding:5px 2px!important}.grid .card{min-height:275px!important}}
+
+/* Coding Island screenshot verification */
+.coder-proof-panel{margin:22px 0 16px;padding:20px;background:#F7F5E9;border:3px solid #355C59;box-shadow:4px 5px 0 #B5C7BA;color:#294642}
+.coder-proof-heading{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;margin-bottom:10px;font-size:1.13rem}
+.coder-proof-tag{padding:4px 8px;background:#E2EEDC;border:1px solid #8EAA98;font-size:.68rem;font-weight:900;letter-spacing:.1em}
+.coder-proof-warning{padding:10px 12px;background:#FFF0D7;border-left:4px solid #B98935;color:#684E23;font-size:.92rem}
+.coder-proof-upload{display:grid;gap:10px;padding:15px;margin:14px 0;background:#fff;border:2px dashed #7E9E91;font-weight:800;cursor:pointer}
+.coder-proof-upload input{max-width:100%;font:inherit;font-weight:500}
+.coder-proof-preview-wrap{max-width:100%;margin:12px 0}
+.coder-proof-preview{display:block;width:auto;max-width:100%;max-height:300px;object-fit:contain;border:2px solid #A8BDB1;background:#fff}
+.coder-proof-file-status,.coder-proof-status,.coder-proof-provider-note{font-size:.9rem;color:#526B65}
+.coder-proof-check{display:flex;align-items:flex-start;gap:10px;margin:12px 0;padding:10px;background:#fff;border:1px solid #C7D5CA;font-size:.91rem;line-height:1.4;cursor:pointer}
+.coder-proof-check input{width:20px;height:20px;flex:0 0 20px;margin-top:1px;accent-color:#326e66}
+.coder-proof-provider-note{padding:10px 12px;background:#EEF1EC}
+.coder-proof-legal{display:inline-block;margin:4px 0 12px;color:#245E58;font-weight:750;text-underline-offset:3px}
+.coder-proof-submit{display:block!important;width:100%!important;min-height:48px!important;padding:12px 18px!important;border:2px solid #284F4B!important;border-radius:4px!important;background:#326E66!important;color:#fff!important;font:inherit!important;font-weight:850!important;cursor:pointer!important}
+.coder-proof-submit:disabled{opacity:.45!important;cursor:not-allowed!important}
+.coder-proof-result{margin:14px 0;padding:14px 16px;background:#fff;border:2px solid #A9BDB0;line-height:1.5}
+.coder-proof-result.is-approved{background:#EDF6E9;border-color:#54845E}
+.coder-proof-result.is-manual{background:#FFF5DE;border-color:#B98935}
+.coder-proof-result.is-revision{background:#FFF0E8;border-color:#B87954}
+.coder-proof-result-title{display:block;margin-bottom:6px;font-size:1.05rem}
+.coder-proof-result p{margin:7px 0}
+.coder-proof-list{margin:6px 0 12px;padding-left:22px}
+.coder-proof-confidence{display:block;margin-top:10px;color:#61736A}
+.coder-proof-note{font-size:.9rem;font-weight:650}
+.legal-footer-links{display:flex;gap:12px;flex-wrap:wrap}
+.legal-footer-links a{color:inherit;font-size:.87rem;font-weight:700;text-decoration:underline;text-underline-offset:3px}
+.cookie-info-banner{position:fixed;z-index:10000;left:16px;right:16px;bottom:16px;display:flex;align-items:center;justify-content:space-between;gap:18px;padding:14px 18px;background:#263F3B;color:#fff;border:2px solid #F3E7C3;box-shadow:0 8px 26px rgba(20,40,35,.28);font-size:.9rem}
+.cookie-info-copy{min-width:0}
+.cookie-info-copy strong{display:block;margin-bottom:3px}
+.cookie-info-copy p{margin:0;color:#E0EBE5;line-height:1.4}
+.cookie-info-actions{display:flex;align-items:center;gap:12px;flex:0 0 auto}
+.cookie-info-actions a{color:#FFF1C7;font-weight:750}
+.cookie-info-actions button{padding:9px 14px;border:2px solid #F3E7C3;background:#F3E7C3;color:#263F3B;font:inherit;font-weight:850;cursor:pointer}
+@media(max-width:650px){.cookie-info-banner{left:8px;right:8px;bottom:8px;display:block;padding:12px}.cookie-info-actions{justify-content:flex-end;margin-top:10px}.coder-proof-panel{padding:15px}.legal-footer-links{gap:9px}}
+
+/* Legal footer layout */
+.foot{align-items:center;flex-wrap:wrap}.legal-footer-links{align-items:center}
+@media(max-width:620px){.foot{display:flex;align-items:flex-start;flex-direction:column;gap:8px}.foot span{margin-top:0}}

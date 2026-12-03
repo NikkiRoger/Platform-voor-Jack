@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Privacy-, cookie- en gebruiksinformatie van Muziek & Media Lab.">
+  <title>Privacy, cookies & gebruik · Muziek & Media Lab</title>
+  <link rel="stylesheet" href="legal.css?v=1">
+</head>
+<body class="legal-page">
+  <main class="legal-wrap">
+    <div class="legal-top">
+      <a class="legal-brand" href="index.html">MUZIEK & MEDIA LAB</a>
+      <a class="legal-back" href="index.html">← Terug naar het platform</a>
+    </div>
+
+    <article class="legal-card" id="privacy">
+      <p class="legal-meta">Privacy · Laatst bijgewerkt: 3 december 2026</p>
+      <h1>Privacy & gegevens</h1>
+      <div class="legal-notice"><strong>Publicatiecontrole vereist.</strong> Dit is een technische concepttekst op basis van de huidige code. De school of organisatie die het platform beheert, moet de gemarkeerde velden invullen, de feitelijke gegevensstromen en contracten controleren en dit document laten nalezen door haar functionaris voor gegevensbescherming (DPO) vóór gebruik met leerlingen.</div>
+
+      <h2>Wie is verantwoordelijk?</h2>
+      <p>Verwerkingsverantwoordelijke: <span class="legal-placeholder">[VUL DE OFFICIËLE NAAM VAN DE SCHOOL/ORGANISATIE IN]</span>.</p>
+      <p>Adres: <span class="legal-placeholder">[VUL HET OFFICIËLE ADRES IN]</span>.</p>
+      <p>Privacycontact: <span class="legal-placeholder">[VUL EEN PRIVACY-E-mailadres IN]</span>.</p>
+      <p>Functionaris voor gegevensbescherming (indien aangesteld): <span class="legal-placeholder">[VUL CONTACTGEGEVENS IN OF VERMELD DAT ER GEEN DPO IS AANGESTELD]</span>.</p>
+
+      <h2>Welke gegevens verwerkt het platform?</h2>
+      <ul class="legal-list">
+        <li>Een gekozen gebruikersnaam, leerling-ID en toegangscode die tijdens de aanmeldsessie in tijdelijke browseropslag worden gebruikt.</li>
+        <li>Opdrachtvoortgang, antwoorden en resultaten die nodig zijn om verder te werken.</li>
+        <li>Vrijwillige feedback die een leerling via het feedbackformulier verstuurt.</li>
+        <li>Bij een AI-controle: de screenshot die de leerling zelf selecteert en de AI-beoordeling. De screenshot wordt door de huidige browsercode niet naar de eigen voortgangsdatabank geüpload; de beoordelingssamenvatting wordt wel bij de opdrachtvoortgang bewaard.</li>
+      </ul>
+
+      <h2>Waarom en op welke rechtsgrond?</h2>
+      <p>De gegevens kunnen worden gebruikt om leerlingen toegang te geven tot hun leeromgeving, hun voortgang te bewaren, feedback te verzamelen en — wanneer de leerling dit zelf start — een visuele AI-controle van een programmeeropdracht uit te voeren.</p>
+      <p>De school/organisatie moet vóór ingebruikname zelf de toepasselijke rechtsgrond per verwerking bepalen en hier invullen: <span class="legal-placeholder">[VUL DE RECHTSGROND EN HET DOEL PER VERWERKING IN, NA ADVIES VAN DE DPO]</span>. Deze pagina beweert niet dat een vinkje in de interface op zichzelf de GDPR-rechtsgrond vormt.</p>
+
+      <h2>Waar worden gegevens verwerkt?</h2>
+      <p>De huidige code gebruikt een Supabase-project voor het bewaren en ophalen van voortgang en feedback. De projectendpoint staat in de broncode als <span class="legal-meta">ynwwfoaotblygzwdbxmq.supabase.co</span>. De beheerder moet de gekozen Supabase-regio, verwerkersovereenkomst, subverwerkers, beveiligingsinstellingen, bewaartermijnen en eventuele doorgiften buiten de EER controleren.</p>
+      <p>De screenshotcontrole gebruikt Puter.js. Alleen nadat de leerling de AI-controle start, geeft de browser het geselecteerde afbeeldingsbestand rechtstreeks als media-invoer door aan de Puter AI-chat. De code uploadt de afbeelding niet naar de eigen Supabase-databank en schrijft ze niet naar Puters cloudbestandsopslag. Puter en de gekozen AI-modelaanbieder ontvangen de afbeelding wel om de aanvraag te verwerken en kunnen eigen technische logs of bewaartermijnen hanteren. De beheerder moet vóór gebruik door leerlingen de exacte aanbieder, locatie, bewaartermijn, contracten en waarborgen controleren.</p>
+      <p>De screenshot wordt niet door deze code in Supabase opgeslagen. De AI-uitkomst — status, korte feedback en beoordelingszekerheid — wordt samen met de voortgang opgeslagen. Het platform bewaart zelf geen screenshotkopie.</p>
+
+      <h2>Bewaartermijn</h2>
+      <p>Bewaartermijn voor accounts, antwoorden, voortgang en feedback: <span class="legal-placeholder">[VUL EEN CONCRETE BEWAARTERMIJN EN VERWIJDERPROCEDURE IN]</span>. Bewaartermijn en eventuele logging bij externe dienstverleners: <span class="legal-placeholder">[CONTROLEER EN VUL IN OP BASIS VAN DE CONTRACTEN EN PRIVACYDOCUMENTATIE VAN DE LEVERANCIERS]</span>.</p>
+
+      <h2>Rechten en vragen</h2>
+      <p>Leerlingen en, waar van toepassing, hun ouders/voogden kunnen via de school/organisatie vragen stellen over inzage, verbetering, verwijdering, beperking of bezwaar. Contactpunt: <span class="legal-placeholder">[VUL HET JUISTE PRIVACYCONTACT IN]</span>. Een klacht kan ook worden voorgelegd aan de Belgische Gegevensbeschermingsautoriteit.</p>
+
+      <h2>Privacy bij screenshots</h2>
+      <ul class="legal-list">
+        <li>Upload enkel een screenshot van je eigen opdracht.</li>
+        <li>Maak namen, gezichten, e-mailadressen, accountgegevens, klasgegevens, wachtwoorden en andere persoonsgegevens onleesbaar of snijd ze weg.</li>
+        <li>Upload geen screenshots van privégesprekken, andere leerlingen of persoonlijke accounts.</li>
+        <li>Een AI-resultaat kan fouten bevatten. Het is een hulpmiddel en geen bewijs van auteurschap of definitieve schoolbeoordeling. Je leerkracht blijft de eindbeoordelaar.</li>
+      </ul>
+    </article>
+
+    <article class="legal-card" id="ai-controle">
+      <p class="legal-meta">AI-controle · Screenshotverwerking</p>
+      <h2>Wat gebeurt er met mijn screenshot?</h2>
+      <ol class="legal-list">
+        <li>Je kiest zelf een PNG-, JPG- of WebP-screenshot van maximaal 4 MB.</li>
+        <li>Je browser toont eerst een voorbeeld. De afbeelding wordt niet verzonden door enkel een bestand te kiezen.</li>
+        <li>Pas wanneer je de AI-controle start, geeft de browser de afbeelding als media-invoer rechtstreeks door aan de Puter AI-chat. De afbeelding wordt niet in de cloudbestandsopslag of Supabase-databank van dit platform gezet.</li>
+        <li>Puter en de gekozen AI-modelaanbieder verwerken de afbeelding en kunnen eigen logs of bewaartermijnen hebben. Dit platform kan die externe verwerking niet controleren of garanderen.</li>
+        <li>De AI vergelijkt het zichtbare resultaat met de opdracht. Als belangrijke onderdelen niet zichtbaar zijn, kan de controle om een leerkracht vragen.</li>
+        <li>De beoordelingssamenvatting wordt bij je opdrachtvoortgang opgeslagen; de screenshot zelf wordt door deze code niet in de platformdatabank bewaard.</li>
+      </ol>
+      <p>Puter vereist een eigen Puter-account. Volgens het User-Pays-model verbruikt elke gebruiker de eigen maandelijkse AI-toelage; wanneer die op is, kan Puter een betaalde upgrade voorstellen. Dit schoolplatform betaalt of beheert die kosten niet. Gebruik dit daarom niet met leerlingen voordat de school uitdrukkelijk heeft beslist dat deze externe account- en betaalregeling geschikt is.</p>
+    </article>
+
+    <article class="legal-card" id="cookies">
+      <p class="legal-meta">Cookiebeleid · Browseropslag</p>
+      <h2>Cookies & noodzakelijke opslag</h2>
+      <p>De huidige projectcode bevat geen advertentie- of analysetrackers. Ze gebruikt wel tijdelijke browseropslag (<code>sessionStorage</code>) voor de aangemelde sessie en om te onthouden dat de cookie-informatiebalk in dezelfde browsersessie werd gesloten. Deze opslag ondersteunt de werking van het platform en verdwijnt wanneer de browsersessie eindigt.</p>
+      <p>Omdat de huidige code enkel noodzakelijke sessieopslag voorziet, vraagt de informatiebalk geen toestemming voor niet-noodzakelijke cookies. Als later analytics, advertenties, embedded externe inhoud of andere niet-noodzakelijke trackers worden toegevoegd, moet dit beleid worden aangepast en moet vóór plaatsing/uitlezing de vereiste toestemming worden gevraagd.</p>
+      <p>Externe diensten en scripts kunnen hun eigen technische opslag of netwerkverzoeken gebruiken. De beheerder moet dit op de gepubliceerde website controleren, inclusief de externe AI-dienst wanneer die wordt gestart.</p>
+    </article>
+
+    <article class="legal-card" id="voorwaarden">
+      <p class="legal-meta">Gebruik</p>
+      <h2>Gebruiksafspraken</h2>
+      <ul class="legal-list">
+        <li>Gebruik het platform voor de opdrachten en activiteiten waarvoor de school het beschikbaar stelt.</li>
+        <li>Upload alleen materiaal dat je mag delen en dat geen onnodige persoonsgegevens van jezelf of anderen bevat.</li>
+        <li>De AI-controle kan fouten maken. Een leerkracht kan een opdracht steeds zelf bekijken en beoordelen.</li>
+        <li>Misbruik, pogingen om accounts van anderen te gebruiken of het versturen van schadelijke bestanden zijn niet toegestaan.</li>
+      </ul>
+      <p>De school/organisatie moet de afspraken afstemmen op haar eigen schoolreglement en dit document vóór publicatie formeel goedkeuren.</p>
+    </article>
+
+    <article class="legal-card" id="copyright">
+      <p class="legal-meta">Intellectuele eigendom</p>
+      <h2>Copyright & merken</h2>
+      <p>© 2026 Muziek & Media Lab. De teksten, vormgeving, programmacode en oorspronkelijke illustraties van dit platform zijn beschermd, tenzij uitdrukkelijk anders vermeld. Kopiëren, herpubliceren of commercieel hergebruiken kan enkel met toestemming van de rechthebbende of wanneer de wet dit toestaat.</p>
+      <p>Scratch, BandLab, Smartschool en andere genoemde namen, logo’s en diensten zijn eigendom van hun respectieve rechthebbenden. Hun vermelding betekent geen officiële samenwerking of goedkeuring.</p>
+      <p>Rechthebbende / verantwoordelijke uitgever: <span class="legal-placeholder">[BEVESTIG WIE DE RECHTEN OP DIT PLATFORM BEZIT EN WIE ALS UITGEVER WORDT VERMELD]</span>.</p>
+    </article>
+
+    <p class="legal-footer">Deze conceptpagina is geen juridisch advies. Laat de definitieve tekst en de feitelijke gegevensstromen controleren door de school/organisatie en haar DPO.</p>
+  </main>
+</body>
+</html>
